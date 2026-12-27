@@ -13,15 +13,14 @@
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Ánima](https://github.com/CamiloJSolis/Anima) | Suggests playlists from the emotion in a photo (team project) | React, Node.js |
-| [Dining philosophers](https://github.com/CamiloJSolis/filosofos-comensales) | Chandy/Misra solution with no deadlock or starvation | C++17 |
+| [Ánima](https://github.com/CamiloJSolis/Anima) | Suggests playlists from the emotion in a photo (team project) | JavaScript, Node.js |
 | [Blockchain demo](https://github.com/CamiloJSolis/python_blockchain_demo) | Proof of work and broadcasting between nodes | Python |
 | [fastfetch-themes](https://github.com/CamiloJSolis/fastfetch-themes) | Terminal layouts and a config builder | Bash |
 
 ### 🛠️ Languages & tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,c,cpp,cs,java,py,js,react,nodejs,mysql,docker,aws,terraform,githubactions,qt,vim&perline=9" alt="Linux, Bash, C, C++, C#, Java, Python, JavaScript, React, Node.js, MySQL, Docker, AWS, Terraform, GitHub Actions, Qt, Vim" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,c,py,js,mysql,docker,githubactions,vim&perline=9" alt="Linux, Bash, C, Python, JavaScript, MySQL, Docker, GitHub Actions, Vim" />
 </p>
 
 ### 🌱 Currently learning
