@@ -1,55 +1,30 @@
 <h1 align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Noto+Sans+Japanese&pause=1000&background=FFFFFF00&center=true&vCenter=true&width=435&lines=Hi+There!+👋;I'm+Camilo+Solís!;こんにちは！;カミロ・ソリスです!" alt="Typing SVG" />
-</a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Noto+Sans+Japanese&pause=1000&background=FFFFFF00&center=true&vCenter=true&width=435&lines=Hi+There!+👋;I'm+Camilo+Solís!;こんにちは！;カミロ・ソリスです!" alt="Hi there, I'm Camilo Solís" />
 </h1>
 
-<h3 align="left">About me:</h3> 
+### About me
 
-<ul>
-  <li>💻 I’m a 3rd-year Systems Engineering student passionate about exploring creativity through code.</li>
-  <li>🐧 I’m enthusiastic about Linux and building tools to enhance system functionality.</li>
-  <li>🌱 I’m continuously learning to create innovative, enterprise-ready software.</li>
-  <li> 🇯🇵 I hold a JLPT N4 certification and am studying for JLPT N3 to support cross-cultural collaboration.</li>
-</ul>
+- 💻 Computer and Systems Engineering student.
+- 🐧 Linux enthusiast working toward systems administration and cybersecurity.
+- 🔧 I run a homelab to practice hardening, firewalls and virtualization.
+- 🇯🇵 JLPT N4 certified, studying for N3.
 
-<hr/>
+### 🚀 Featured projects
 
-<h2 align="center">🛠️ Languages & Tools ⚒️</h2>
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cs,java,py,qt,mysql,docker,vim"/>
-  </a>
-</div>
+| Project | What it does | Built with |
+|---|---|---|
+| [Ánima](https://github.com/CamiloJSolis/Anima) | Suggests playlists from the emotion in a photo (team project) | React, Node.js |
+| [Dining philosophers](https://github.com/CamiloJSolis/filosofos-comensales) | Chandy/Misra solution with no deadlock or starvation | C++17 |
+| [Blockchain demo](https://github.com/CamiloJSolis/python_blockchain_demo) | Proof of work and broadcasting between nodes | Python |
+| [fastfetch-themes](https://github.com/CamiloJSolis/fastfetch-themes) | Terminal layouts and a config builder | Bash |
 
-<hr/>
+### 🛠️ Languages & tools
 
-<h2 align="center">🌟 Currently Learning</h2>
-<div align="left">
-  <ul>
-    <li>Deepening expertise in C and Linux development for system-level programming.</li>
-    <li>Mastering Docker for building scalable, containerized applications.</li>
-    <li>Exploring Rust, HTML, CSS, React, Node.js, and Flask for modern web development.</li>
-  </ul>
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,c,cpp,cs,java,py,js,react,nodejs,mysql,docker,aws,terraform,githubactions,qt,vim&perline=9" alt="Linux, Bash, C, C++, C#, Java, Python, JavaScript, React, Node.js, MySQL, Docker, AWS, Terraform, GitHub Actions, Qt, Vim" />
+</p>
 
-<hr/>
+### 🌱 Currently learning
 
-<h2 align="center">⚡ Stats ⚡</h2>
-<div align="center" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
-  <div>
-    <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=CamiloJSolis&theme=highcontrast&background=000000&border=FFEE00&stroke=FFEE00&fire=FF1111&ring=FFEE00&currStreakNum=FF1111&sideNums=007AFF&currStreakLabel=00F0FF&sideLabels=007AFF&dates=00F0FF" alt="GitHub Streak" />
-    </a>
-  </div>
-  <div>
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-      <img src="https://github-readme-stats.vercel.app/api?username=CamiloJSolis&show_icons=true&icon_color=FF1111&ring_color=00F0FF&theme=highcontrast&title_color=00F0FF&text_color=00CFFF&border_color=FFEE00" alt="GitHub Stats" />
-    </a>
-  </div>
-</div>
-
-<div align="center" style="margin-top: 20px;">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CamiloJSolis&theme=highcontrast&title_color=00F0FF&border_color=FFEE00&text_color=00CFFF&layout=compact" alt="Top Languages" />
-  </a>
-</div>
-
+- Linux administration and security hardening.
+- C and system-level programming.
